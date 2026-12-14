@@ -18,7 +18,12 @@ export default defineConfig(({ mode }) => {
     ssr: { external: ["@resvg/resvg-js", "satori"] },
     plugins: [
       devtools(),
-      nitro({ traceDeps: ["satori*", "harfbuzzjs*", "@resvg/resvg-js*"] }),
+      nitro({
+        traceDeps: ["satori*", "harfbuzzjs*", "@resvg/resvg-js*"],
+        // This Nitro release knows Node 20-24 only and would fall back to
+        // nodejs24.x; keep the functions on the .nvmrc major.
+        vercel: { functions: { runtime: "nodejs26.x" } },
+      }),
       tailwindcss(),
       tanstackStart(),
       viteReact(),
