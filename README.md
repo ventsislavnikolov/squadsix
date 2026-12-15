@@ -18,7 +18,7 @@ Every step is stored and shown under "Как реши Jev" on the match page. Je
 through OpenRouter (`OPENROUTER_API_KEY`, model `~typesafe/jev-latest`). Without the key,
 the app uses arithmetic only and says so.
 
-Ratings are admin-only. Rules and vocabulary: see `CONTEXT.md`.
+Ratings are admin-only. Rules and vocabulary: see `GLOSSARY.md`.
 
 ## Stack
 
