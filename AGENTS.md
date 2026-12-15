@@ -4,7 +4,7 @@ Picks fair 6-a-side teams for the office game: the admin keeps the roster,
 players sign up for an announced game (or someone picks the twelve on the
 spot), Jev proposes three splits, the twelve vote, and the admin locks the
 game and enters the result. Bilingual (Bulgarian by default, English). It runs
-on Vercel. Domain words and product decisions: `CONTEXT.md`.
+on Vercel. Domain words and product decisions: `GLOSSARY.md`.
 
 ## Stack
 
@@ -68,7 +68,7 @@ typecheck and test on every pull request and every push to `main`.
   (`sql`), the AI adapter and `fetch`, as the existing tests do.
 - Ratings, rules and Jev's trace are admin-only. `repo.ts` drops ratings for
   everyone else; rules are never shown or hinted at outside the admin pages
-  (`CONTEXT.md`, "Rules").
+  (`GLOSSARY.md`, "Rules").
 - There is no scheduler: time-based steps run when someone opens the app
   (`repo.dueNow`). Keep them idempotent.
 - The database is `db/schema.sql` plus the numbered migrations after it,
