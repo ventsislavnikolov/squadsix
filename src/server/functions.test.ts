@@ -50,7 +50,8 @@ import {
   withdraw,
 } from "./functions";
 import { resolveCoords } from "./geo";
-import { balanceWithJev, type HarnessResult } from "./jev-harness";
+import type { HarnessResult } from "./jev-harness";
+import { balanceWithJev } from "./jev-harness";
 import { logAction, readLog } from "./log";
 
 // Server functions run their handler directly, after the validator parses the input,

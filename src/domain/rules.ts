@@ -19,10 +19,7 @@ export interface Rules {
 export const NO_RULES: Rules = { together: [], apart: [] };
 
 export type RuleProblem =
-  | "rule-exists"
-  | "rule-taken"
-  | "rule-limit"
-  | "rule-conflict";
+  "rule-exists" | "rule-taken" | "rule-limit" | "rule-conflict";
 
 /**
  * How many rule pairs this split breaks: a Together pair on opposite sides, or an Apart

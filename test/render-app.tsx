@@ -10,13 +10,8 @@ import {
 } from "@tanstack/react-router";
 import { render } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import {
-  Children,
-  createElement,
-  isValidElement,
-  type ReactElement,
-  type ReactNode,
-} from "react";
+import type { ReactElement, ReactNode } from "react";
+import { Children, createElement, isValidElement } from "react";
 import { vi } from "vitest";
 import type { Session } from "@/server/functions";
 import { Route as rootRoute } from "../src/routes/__root";

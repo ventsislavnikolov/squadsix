@@ -14,20 +14,16 @@ import {
 import { z } from "zod";
 import { SQUAD_SIZE } from "@/domain/balance";
 import type { Lang } from "@/domain/names";
-import { type RuleProblem, ruleProblem, TOGETHER_MAX } from "@/domain/rules";
+import type { RuleProblem } from "@/domain/rules";
+import { ruleProblem, TOGETHER_MAX } from "@/domain/rules";
 import {
   guestsOpen,
   hasStarted,
   MAX_DAYS_AHEAD,
   mayEdit,
 } from "@/domain/signup";
-import {
-  type Coords,
-  GAME_SECONDS,
-  NOWCAST_SECONDS,
-  type Nowcast,
-  SOFIA,
-} from "@/lib/weather";
+import type { Coords, Nowcast } from "@/lib/weather";
+import { GAME_SECONDS, NOWCAST_SECONDS, SOFIA } from "@/lib/weather";
 import {
   checkCredentials,
   endSession,
@@ -38,7 +34,6 @@ import {
 import { resolveCoords } from "./geo";
 import { balanceWithJev } from "./jev-harness";
 import { logAction, readLog } from "./log";
-// biome-ignore lint/performance/noNamespaceImport: server-only, and `repo.` marks each database call; many server functions share their repo function's name.
 import * as repo from "./repo";
 
 export type ErrorCode =

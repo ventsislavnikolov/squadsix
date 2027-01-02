@@ -289,7 +289,6 @@
 .weather-stars {
   position: absolute;
   inset: 0;
-  /* biome-ignore lint/suspicious/useBaseline: the stars fade out towards the horizon where supported, and show evenly elsewhere. */
   mask-image: linear-gradient(to bottom, #000 30%, transparent 95%);
   animation: weather-twinkle 5s ease-in-out infinite alternate;
 }

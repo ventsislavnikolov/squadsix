@@ -14,24 +14,18 @@
 // Every call is recorded as a step so the match page can show how the teams were chosen.
 // Steps carry data, not sentences: the page words them in the reader's language.
 
-import {
-  type AnyEvaluateAdapter,
-  boolean,
-  choice,
-  decide,
-  score,
-} from "@tanstack/ai";
+import type { AnyEvaluateAdapter } from "@tanstack/ai";
+import { boolean, choice, decide, score } from "@tanstack/ai";
 import { createOpenRouterDecider } from "@tanstack/ai-openrouter";
+import type { Player, Split, SplitScore } from "@/domain/balance";
 import {
   bestSplits,
   effectiveRating,
-  type Player,
   playerById,
-  type Split,
-  type SplitScore,
   scoreSplit,
 } from "@/domain/balance";
-import { brokenRules, inPlay, NO_RULES, type Rules } from "@/domain/rules";
+import type { Rules } from "@/domain/rules";
+import { brokenRules, inPlay, NO_RULES } from "@/domain/rules";
 import { SITE } from "@/lib/preview";
 
 /** Jev as OpenRouter hosts it. */
@@ -64,12 +58,7 @@ export interface Verdict {
 
 /** Plain JSON — trace steps go to Postgres and over the wire as-is. */
 export type Json =
-  | string
-  | number
-  | boolean
-  | null
-  | Json[]
-  | { [key: string]: Json };
+  string | number | boolean | null | Json[] | { [key: string]: Json };
 
 interface JevCall {
   answers: { [key: string]: Json };

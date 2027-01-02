@@ -4,7 +4,8 @@ import {
   useSuspenseQuery,
 } from "@tanstack/react-query";
 import { createFileRoute } from "@tanstack/react-router";
-import { type ChangeEvent, useCallback, useId, useState } from "react";
+import type { ChangeEvent } from "react";
+import { useCallback, useId, useState } from "react";
 import { Empty, PANE, PageHead } from "@/components/page";
 import { ListSkeleton } from "@/components/skeletons";
 import { Button } from "@/components/ui/button";

@@ -1,11 +1,6 @@
 import { describe, expect, it } from "vitest";
-import {
-  brokenRules,
-  inPlay,
-  NO_RULES,
-  type Rules,
-  ruleProblem,
-} from "./rules";
+import type { Rules } from "./rules";
+import { brokenRules, inPlay, NO_RULES, ruleProblem } from "./rules";
 
 describe("inPlay", () => {
   const rules: Rules = {

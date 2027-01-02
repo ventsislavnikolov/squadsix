@@ -2,7 +2,8 @@
 // waiting (`warm`); components read them with useSuspenseQuery, so the page shows its
 // skeleton at once and never renders half-loaded.
 
-import { type QueryClient, queryOptions } from "@tanstack/react-query";
+import type { QueryClient } from "@tanstack/react-query";
+import { queryOptions } from "@tanstack/react-query";
 import {
   getBalls,
   getFullRoster,

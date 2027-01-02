@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
 import { screen, waitFor } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { SOFIA, type Weather } from "@/lib/weather";
+import type { Weather } from "@/lib/weather";
+import { SOFIA } from "@/lib/weather";
 import type { MatchdayView } from "@/server/repo";
 import { renderComponent } from "../../test/render-component";
 import { getCoords, getNowcast } from "../../test/server-functions";

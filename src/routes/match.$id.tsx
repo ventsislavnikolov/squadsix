@@ -1,5 +1,5 @@
+import type { UseMutationResult } from "@tanstack/react-query";
 import {
-  type UseMutationResult,
   useMutation,
   useQueryClient,
   useSuspenseQuery,
@@ -14,14 +14,8 @@ import {
   RefreshCwIcon,
   Share2Icon,
 } from "lucide-react";
-import {
-  type ChangeEvent,
-  type ComponentProps,
-  type ReactNode,
-  useCallback,
-  useEffect,
-  useState,
-} from "react";
+import type { ChangeEvent, ComponentProps, ReactNode } from "react";
+import { useCallback, useEffect, useState } from "react";
 import { ConfirmButton } from "@/components/confirm-button";
 import { JevTrace } from "@/components/jev-trace";
 import { PANE, PageHead, Section } from "@/components/page";
