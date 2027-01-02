@@ -13,17 +13,12 @@ export default defineConfig(({ mode }) => {
 
   return {
     resolve: { tsconfigPaths: true },
-    // Link-preview pictures: resvg is a native addon and satori's harfbuzz needs
-    // __dirname, so both ship as real packages instead of being bundled.
+    // Link-preview pictures: resvg is a native addon and satori carries its
+    // own WebAssembly, so both ship as real packages instead of being bundled.
     ssr: { external: ["@resvg/resvg-js", "satori"] },
     plugins: [
       devtools(),
-      nitro({
-        traceDeps: ["satori*", "harfbuzzjs*", "@resvg/resvg-js*"],
-        // This Nitro release knows Node 20-24 only and would fall back to
-        // nodejs24.x; keep the functions on the .nvmrc major.
-        vercel: { functions: { runtime: "nodejs26.x" } },
-      }),
+      nitro({ traceDeps: ["satori*", "@resvg/resvg-js*"] }),
       tailwindcss(),
       tanstackStart(),
       viteReact(),

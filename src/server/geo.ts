@@ -2,7 +2,8 @@
 // one (maps.app.goo.gl) has to be followed to the full link it stands for. Server-only: the browser can't
 // follow Google's redirects, and we only ever fetch Google's own hosts.
 
-import { type Coords, parseCoords } from "@/lib/weather";
+import type { Coords } from "@/lib/weather";
+import { parseCoords } from "@/lib/weather";
 
 const GOOGLE =
   /^(?:maps\.app\.goo\.gl|goo\.gl|g\.co|(?:www\.|maps\.)?google\.[a-z.]{2,6})$/u;

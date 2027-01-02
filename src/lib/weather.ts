@@ -6,14 +6,7 @@
 import { queryOptions } from "@tanstack/react-query";
 
 export type WeatherKind =
-  | "clear"
-  | "partly"
-  | "cloudy"
-  | "fog"
-  | "drizzle"
-  | "rain"
-  | "snow"
-  | "storm";
+  "clear" | "partly" | "cloudy" | "fog" | "drizzle" | "rain" | "snow" | "storm";
 
 export interface Weather {
   /** mm in that hour: the middle of what the models say. */

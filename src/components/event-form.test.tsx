@@ -5,13 +5,8 @@ import { SOFIA, sofiaInstant } from "@/lib/weather";
 import type { Venue } from "@/server/repo";
 import { renderComponent } from "../../test/render-component";
 import { weather } from "../../test/weather-fixture";
-import {
-  EventForm,
-  type EventValues,
-  sofiaToday,
-  VenueSelect,
-  venueInput,
-} from "./event-form";
+import type { EventValues } from "./event-form";
+import { EventForm, sofiaToday, VenueSelect, venueInput } from "./event-form";
 
 vi.mock("@/server/functions", () => import("../../test/server-functions"));
 

@@ -1,16 +1,17 @@
 import { assert, describe, expect, it } from "vitest";
+import type { Player } from "./balance";
 import {
   bestSplits,
   formatRating,
   overlap,
-  type Player,
   playerById,
   RATING_STEPS,
   scoreSplit,
   splitKey,
   splitProblem,
 } from "./balance";
-import { brokenRules, type Rules } from "./rules";
+import type { Rules } from "./rules";
+import { brokenRules } from "./rules";
 
 const EXACTLY_SIX = /exactly 6/u;
 const TWICE = /twice/u;

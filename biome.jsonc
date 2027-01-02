@@ -12,7 +12,8 @@
   // Class sorting reads the theme, so the app's own colors (`text-fg/45`)
   // sort as the utilities they are.
   "tailwind": { "stylesheet": "./src/styles.css" },
+  // CHANGELOG.md is written by semantic-release, in its own format.
   "files": {
-    "includes": ["!public"]
+    "includes": ["!public", "!CHANGELOG.md"]
   }
 }

@@ -2,14 +2,10 @@
 // (numerics as strings); this file is where they become typed values — and where ratings
 // are dropped for anyone who is not the admin. Nothing above this layer decides that.
 
-import { type Player, SQUAD_SIZE } from "@/domain/balance";
-import {
-  findGuest,
-  nameFromInput,
-  type PersonName,
-  type ShortName,
-  shortNames,
-} from "@/domain/names";
+import type { Player } from "@/domain/balance";
+import { SQUAD_SIZE } from "@/domain/balance";
+import type { PersonName, ShortName } from "@/domain/names";
+import { findGuest, nameFromInput, shortNames } from "@/domain/names";
 import type { Rules } from "@/domain/rules";
 import {
   hasStarted,

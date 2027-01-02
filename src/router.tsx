@@ -1,5 +1,6 @@
 import { QueryClient } from "@tanstack/react-query";
-import { type AnyRouter, createRouter } from "@tanstack/react-router";
+import type { AnyRouter } from "@tanstack/react-router";
+import { createRouter } from "@tanstack/react-router";
 import { setupRouterSsrQueryIntegration } from "@tanstack/react-router-ssr-query";
 import { ListSkeleton } from "./components/skeletons";
 import { routeTree } from "./routeTree.gen";

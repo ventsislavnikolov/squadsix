@@ -3,7 +3,8 @@
 // Everything the model says about a split is re-derived here before anyone sees it, so a
 // proposal on screen always carries our totals, not the model's claim about them.
 
-import { brokenRules, NO_RULES, type Rules } from "./rules";
+import type { Rules } from "./rules";
+import { brokenRules, NO_RULES } from "./rules";
 
 export const TEAM_SIZE = 6;
 export const SQUAD_SIZE = TEAM_SIZE * 2;

@@ -14,16 +14,13 @@ import {
 } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
+import type { Coords, Model, Nowcast, Weather } from "@/lib/weather";
 import {
-  type Coords,
   GAME_SECONDS,
-  type Model,
   NOWCAST_SECONDS,
-  type Nowcast,
   parseCoords,
   SOFIA,
   strengthOf,
-  type Weather,
   weatherQuery,
 } from "@/lib/weather";
 import { getCoords, getNowcast } from "@/server/functions";

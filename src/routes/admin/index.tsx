@@ -5,7 +5,8 @@ import {
 } from "@tanstack/react-query";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { LogOutIcon, PlusIcon } from "lucide-react";
-import { type ChangeEvent, useCallback, useId, useState } from "react";
+import type { ChangeEvent } from "react";
+import { useCallback, useId, useState } from "react";
 import { PANE, PageHead, Section } from "@/components/page";
 import { ListSkeleton } from "@/components/skeletons";
 import { Button } from "@/components/ui/button";
@@ -19,7 +20,8 @@ import {
 } from "@/components/ui/select";
 import { Switch } from "@/components/ui/switch";
 import { RATING_STEPS } from "@/domain/balance";
-import { bgToEn, enToBg, type PersonName } from "@/domain/names";
+import type { PersonName } from "@/domain/names";
+import { bgToEn, enToBg } from "@/domain/names";
 import { useI18n } from "@/lib/i18n";
 import { fullRosterQuery, warm } from "@/lib/queries";
 import { cn } from "@/lib/utils";

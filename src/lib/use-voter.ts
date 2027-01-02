@@ -1,6 +1,7 @@
 import { useQueryClient, useSuspenseQuery } from "@tanstack/react-query";
 import { useCallback, useEffect, useSyncExternalStore } from "react";
-import { rememberMe, type Session } from "@/server/functions";
+import type { Session } from "@/server/functions";
+import { rememberMe } from "@/server/functions";
 import { sessionQuery } from "./queries";
 
 // Who is holding this phone: a player id, remembered per browser. There is no sign-in for

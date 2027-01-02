@@ -1,6 +1,7 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
-import { type ChangeEvent, type FormEvent, useCallback, useState } from "react";
+import type { ChangeEvent, FormEvent } from "react";
+import { useCallback, useState } from "react";
 import { PANE, PageHead } from "@/components/page";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";

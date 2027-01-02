@@ -5,7 +5,7 @@ proposals, everyone votes.
 
 ## How the teams are chosen
 
-Jev (TypeSafe AI) is a *decision* model: it answers typed questions (yes/no, pick one, score)
+Jev (TypeSafe AI) is a _decision_ model: it answers typed questions (yes/no, pick one, score)
 with calibrated probabilities. It does not write text and is weak at arithmetic, so the
 harness in `src/server/jev-harness.ts` splits the work:
 

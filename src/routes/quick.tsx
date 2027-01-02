@@ -6,7 +6,8 @@ import {
 } from "@tanstack/react-query";
 import { createFileRoute, redirect, useNavigate } from "@tanstack/react-router";
 import { LoaderIcon, SearchIcon, UserPlusIcon } from "lucide-react";
-import { type ChangeEvent, type FormEvent, useCallback, useState } from "react";
+import type { ChangeEvent, FormEvent } from "react";
+import { useCallback, useState } from "react";
 import { z } from "zod";
 import { VenueSelect } from "@/components/event-form";
 import { Empty, PANE, PageHead, Section } from "@/components/page";

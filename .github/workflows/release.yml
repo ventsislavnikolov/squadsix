@@ -24,9 +24,9 @@ jobs:
       # Straight from npm rather than package.json: the app never imports any of it.
       - run: >
           npx --yes
-          -p semantic-release@25
-          -p @semantic-release/changelog@7
-          -p @semantic-release/git@11
+          -p semantic-release@26
+          -p @semantic-release/changelog@8
+          -p @semantic-release/git@12
           semantic-release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
