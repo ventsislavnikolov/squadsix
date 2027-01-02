@@ -1,13 +1,14 @@
-// Satori reads woff, not woff2, and wants static weights. Inlined into the server bundle
+// Satori wants static weights, not the variable font. Inlined into the server bundle
 // so the function never has to find font files on disk.
-import cyr500 from "@fontsource/onest/files/onest-cyrillic-500-normal.woff?inline";
-import cyr700 from "@fontsource/onest/files/onest-cyrillic-700-normal.woff?inline";
-import lat500 from "@fontsource/onest/files/onest-latin-500-normal.woff?inline";
-import lat700 from "@fontsource/onest/files/onest-latin-700-normal.woff?inline";
+import cyr500 from "@fontsource/onest/files/onest-cyrillic-500-normal.woff2?inline";
+import cyr700 from "@fontsource/onest/files/onest-cyrillic-700-normal.woff2?inline";
+import lat500 from "@fontsource/onest/files/onest-latin-500-normal.woff2?inline";
+import lat700 from "@fontsource/onest/files/onest-latin-700-normal.woff2?inline";
 import { Resvg } from "@resvg/resvg-js";
 import { createFileRoute } from "@tanstack/react-router";
 import satori from "satori";
-import { matchPreview, type Preview } from "@/lib/preview";
+import type { Preview } from "@/lib/preview";
+import { matchPreview } from "@/lib/preview";
 import { getMatchday } from "@/server/repo";
 
 const font = (dataUrl: string) =>
