@@ -11,6 +11,7 @@
 import { spawnSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
 const HUSKY_HOOKS_PATH = ".husky/_";
 
@@ -32,7 +33,9 @@ if (gitDir.error || gitDir.status !== 0) {
   skip("Git metadata is unavailable");
 }
 
-const [command, ...install] = ["pnpm", "exec", "lefthook", "install"];
+// Lefthook runs through Node: on Windows `pnpm` is a .cmd file, which
+// spawnSync cannot start without a shell.
+const install = [fileURLToPath(import.meta.resolve("lefthook")), "install"];
 const hooksPath = git("config", "--local", "core.hooksPath").stdout.trim();
 if (hooksPath === HUSKY_HOOKS_PATH) {
   const commonDir = git(
@@ -48,5 +51,5 @@ if (hooksPath === HUSKY_HOOKS_PATH) {
     install.push("--force");
   }
 }
-const lefthook = spawnSync(command, install, { stdio: "inherit" });
+const lefthook = spawnSync(process.execPath, install, { stdio: "inherit" });
 process.exit(lefthook.status ?? 1);

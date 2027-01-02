@@ -1,0 +1,3 @@
+# Unix line endings on every system: Biome refuses the CRLF that Git for
+# Windows checks out by default.
+* text=auto eol=lf

@@ -4,3 +4,7 @@ allowBuilds:
   esbuild: true
   lightningcss: true
   "@openrouter/sdk": false
+
+# Install a release as soon as it is published. pnpm otherwise refuses anything
+# less than a day old, which blocks `pnpm install` right after an update.
+minimumReleaseAge: 0
